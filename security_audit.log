@@ -1,0 +1,12 @@
+WARNING:root:Unauthorized access attempt at 2026-03-29 17:45:19.590507
+WARNING:root:Unauthorized access attempt at 2026-03-29 17:45:26.159666
+INFO:root:DATA_ACCESS: {'timestamp': '2026-03-29 18:43:18', 'method': 'GET', 'url': '/docs', 'status_code': 200, 'client_ip': '127.0.0.1'}
+INFO:root:DATA_ACCESS: {'timestamp': '2026-03-29 18:43:18', 'method': 'GET', 'url': '/openapi.json', 'status_code': 200, 'client_ip': '127.0.0.1'}
+INFO:root:AUTHORIZED: Successful API Key validation at 2026-03-29 18:43:30
+INFO:root:DATA_ACCESS: {'timestamp': '2026-03-29 18:43:30', 'method': 'GET', 'url': '/api/kpi/all', 'status_code': 200, 'client_ip': '127.0.0.1'}
+INFO:root:AUTHORIZED: Successful API Key validation at 2026-03-29 18:44:14
+INFO:root:DATA_ACCESS: {'timestamp': '2026-03-29 18:44:14', 'method': 'GET', 'url': '/api/ny-averages', 'status_code': 200, 'client_ip': '127.0.0.1'}
+WARNING:root:ACCESS_DENIED: {'timestamp': '2026-03-29 19:06:30', 'method': 'GET', 'url': '/', 'status_code': 404, 'client_ip': '127.0.0.1'}
+WARNING:root:ACCESS_DENIED: {'timestamp': '2026-03-29 19:06:30', 'method': 'GET', 'url': '/favicon.ico', 'status_code': 404, 'client_ip': '127.0.0.1'}
+INFO:root:DATA_ACCESS: {'timestamp': '2026-03-29 19:06:34', 'method': 'GET', 'url': '/docs', 'status_code': 200, 'client_ip': '127.0.0.1'}
+INFO:root:DATA_ACCESS: {'timestamp': '2026-03-29 19:06:34', 'method': 'GET', 'url': '/openapi.json', 'status_code': 200, 'client_ip': '127.0.0.1'}
